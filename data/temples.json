@@ -1,0 +1,458 @@
+[
+  {
+    "name": "Vaishno Devi",
+    "place": "Katra",
+    "state": "Jammu & Kashmir",
+    "deity": "Durga",
+    "known": "Cave shrine of the Mother Goddess in the Trikuta hills; a 12 km trek or helicopter",
+    "url": ""
+  },
+  {
+    "name": "Amarnath Cave",
+    "place": "Pahalgam",
+    "state": "Jammu & Kashmir",
+    "deity": "Shiva",
+    "known": "Natural ice lingam; the yatra is open only in July and August",
+    "url": ""
+  },
+  {
+    "name": "Jwala Ji",
+    "place": "Kangra",
+    "state": "Himachal Pradesh",
+    "deity": "Durga",
+    "known": "Shakti Peetha where eternal natural flames are worshipped as the goddess",
+    "url": ""
+  },
+  {
+    "name": "Naina Devi",
+    "place": "Bilaspur",
+    "state": "Himachal Pradesh",
+    "deity": "Durga",
+    "known": "Hilltop Shakti Peetha above the Gobind Sagar lake",
+    "url": ""
+  },
+  {
+    "name": "Kedarnath",
+    "place": "Rudraprayag",
+    "state": "Uttarakhand",
+    "deity": "Shiva",
+    "known": "Highest of the 12 Jyotirlingas and one of the Chota Char Dham",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Badrinath",
+    "place": "Chamoli",
+    "state": "Uttarakhand",
+    "deity": "Vishnu",
+    "known": "One of the four Char Dham and the Chota Char Dham, on the Alaknanda",
+    "url": ""
+  },
+  {
+    "name": "Har Ki Pauri",
+    "place": "Haridwar",
+    "state": "Uttarakhand",
+    "deity": "Ganga",
+    "known": "Evening Ganga aarti on the ghats; site of the Kumbh Mela",
+    "url": ""
+  },
+  {
+    "name": "Kashi Vishwanath",
+    "place": "Varanasi",
+    "state": "Uttar Pradesh",
+    "deity": "Shiva",
+    "known": "Jyotirlinga in the holiest city of Kashi, on the Ganga",
+    "url": "https://worldofhindus.com/temples/kashi-vishwanath-varanasi/"
+  },
+  {
+    "name": "Sankat Mochan Hanuman",
+    "place": "Varanasi",
+    "state": "Uttar Pradesh",
+    "deity": "Hanuman",
+    "known": "Founded by Goswami Tulsidas; famous for its besan laddoo prasad",
+    "url": ""
+  },
+  {
+    "name": "Shri Ram Janmabhoomi",
+    "place": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "deity": "Rama",
+    "known": "Temple at the birthplace of Lord Rama, consecrated in January 2024",
+    "url": ""
+  },
+  {
+    "name": "Hanuman Garhi",
+    "place": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "deity": "Hanuman",
+    "known": "Hilltop fort-temple visited before Ram Lalla darshan",
+    "url": ""
+  },
+  {
+    "name": "Krishna Janmabhoomi",
+    "place": "Mathura",
+    "state": "Uttar Pradesh",
+    "deity": "Krishna",
+    "known": "Marks the prison cell where Krishna was born",
+    "url": ""
+  },
+  {
+    "name": "Banke Bihari",
+    "place": "Vrindavan",
+    "state": "Uttar Pradesh",
+    "deity": "Krishna",
+    "known": "Beloved Krishna temple where curtains are drawn every few minutes during darshan",
+    "url": ""
+  },
+  {
+    "name": "Prem Mandir",
+    "place": "Vrindavan",
+    "state": "Uttar Pradesh",
+    "deity": "Krishna",
+    "known": "White marble temple of Radha-Krishna and Sita-Rama, lit up at night",
+    "url": ""
+  },
+  {
+    "name": "Akshardham",
+    "place": "New Delhi",
+    "state": "Delhi",
+    "deity": "Swaminarayan",
+    "known": "Vast carved sandstone and marble complex with exhibitions and a water show",
+    "url": ""
+  },
+  {
+    "name": "Birla Mandir (Laxminarayan)",
+    "place": "New Delhi",
+    "state": "Delhi",
+    "deity": "Vishnu",
+    "known": "Lakshmi-Narayan temple inaugurated by Mahatma Gandhi in 1939",
+    "url": ""
+  },
+  {
+    "name": "Salasar Balaji",
+    "place": "Churu",
+    "state": "Rajasthan",
+    "deity": "Hanuman",
+    "known": "Hanuman with a beard and moustache; huge fairs on Chaitra and Ashwin Purnima",
+    "url": ""
+  },
+  {
+    "name": "Mehandipur Balaji",
+    "place": "Dausa",
+    "state": "Rajasthan",
+    "deity": "Hanuman",
+    "known": "Known for rituals of release from negative influences",
+    "url": ""
+  },
+  {
+    "name": "Shrinathji",
+    "place": "Nathdwara",
+    "state": "Rajasthan",
+    "deity": "Krishna",
+    "known": "Child Krishna lifting Govardhan; home of Pichwai painting",
+    "url": ""
+  },
+  {
+    "name": "Brahma Temple",
+    "place": "Pushkar",
+    "state": "Rajasthan",
+    "deity": "Brahma",
+    "known": "One of very few temples to Brahma, beside the holy Pushkar lake",
+    "url": ""
+  },
+  {
+    "name": "Somnath",
+    "place": "Veraval",
+    "state": "Gujarat",
+    "deity": "Shiva",
+    "known": "First of the 12 Jyotirlingas, on the Arabian Sea shore",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Dwarkadhish",
+    "place": "Dwarka",
+    "state": "Gujarat",
+    "deity": "Krishna",
+    "known": "Krishna's kingdom and one of the four Char Dham",
+    "url": ""
+  },
+  {
+    "name": "Ambaji",
+    "place": "Banaskantha",
+    "state": "Gujarat",
+    "deity": "Durga",
+    "known": "Shakti Peetha where a sacred yantra, not an idol, is worshipped",
+    "url": ""
+  },
+  {
+    "name": "Shree Siddhivinayak",
+    "place": "Mumbai",
+    "state": "Maharashtra",
+    "deity": "Ganesha",
+    "known": "Right-trunked Ganesha in Prabhadevi; lakhs of devotees on Tuesdays",
+    "url": "https://worldofhindus.com/temples/siddhivinayak-mumbai/"
+  },
+  {
+    "name": "Mahalakshmi",
+    "place": "Mumbai",
+    "state": "Maharashtra",
+    "deity": "Lakshmi",
+    "known": "Mahalakshmi, Mahakali and Mahasaraswati by the sea at Breach Candy",
+    "url": ""
+  },
+  {
+    "name": "Mahalaxmi (Ambabai)",
+    "place": "Kolhapur",
+    "state": "Maharashtra",
+    "deity": "Lakshmi",
+    "known": "Shakti Peetha; sunlight falls on the deity on set days each year (Kiranotsav)",
+    "url": ""
+  },
+  {
+    "name": "Shirdi Sai Baba",
+    "place": "Shirdi",
+    "state": "Maharashtra",
+    "deity": "Sai Baba",
+    "known": "Samadhi Mandir of Sai Baba, visited by people of every faith",
+    "url": ""
+  },
+  {
+    "name": "Trimbakeshwar",
+    "place": "Nashik",
+    "state": "Maharashtra",
+    "deity": "Shiva",
+    "known": "Jyotirlinga with three faces, near the source of the Godavari",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Vitthal Rukmini",
+    "place": "Pandharpur",
+    "state": "Maharashtra",
+    "deity": "Krishna",
+    "known": "Vithoba, destination of the Ashadhi Ekadashi wari pilgrimage",
+    "url": ""
+  },
+  {
+    "name": "Mahakaleshwar",
+    "place": "Ujjain",
+    "state": "Madhya Pradesh",
+    "deity": "Shiva",
+    "known": "South-facing Jyotirlinga, famous for the dawn Bhasma Aarti",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Omkareshwar",
+    "place": "Khandwa",
+    "state": "Madhya Pradesh",
+    "deity": "Shiva",
+    "known": "Jyotirlinga on an Om-shaped island in the Narmada",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Ram Raja Mandir",
+    "place": "Orchha",
+    "state": "Madhya Pradesh",
+    "deity": "Rama",
+    "known": "Rama worshipped as a reigning king, with a guard of honour",
+    "url": ""
+  },
+  {
+    "name": "Khajuraho (Kandariya Mahadeva)",
+    "place": "Chhatarpur",
+    "state": "Madhya Pradesh",
+    "deity": "Shiva",
+    "known": "UNESCO World Heritage temple group of the Chandela kings",
+    "url": ""
+  },
+  {
+    "name": "Jagannath",
+    "place": "Puri",
+    "state": "Odisha",
+    "deity": "Krishna",
+    "known": "Char Dham temple of Jagannath, Balabhadra and Subhadra; the Rath Yatra",
+    "url": ""
+  },
+  {
+    "name": "Konark Sun Temple",
+    "place": "Konark",
+    "state": "Odisha",
+    "deity": "Surya",
+    "known": "UNESCO site built as the Sun god's giant stone chariot",
+    "url": ""
+  },
+  {
+    "name": "Lingaraj",
+    "place": "Bhubaneswar",
+    "state": "Odisha",
+    "deity": "Shiva",
+    "known": "Great 11th-century temple of Harihara, Shiva and Vishnu in one",
+    "url": ""
+  },
+  {
+    "name": "Kalighat",
+    "place": "Kolkata",
+    "state": "West Bengal",
+    "deity": "Kali",
+    "known": "Shakti Peetha of Kali; gave its name to Calcutta, by one account",
+    "url": ""
+  },
+  {
+    "name": "Dakshineswar Kali",
+    "place": "Kolkata",
+    "state": "West Bengal",
+    "deity": "Kali",
+    "known": "Bhavatarini Kali on the Hooghly, where Sri Ramakrishna lived",
+    "url": ""
+  },
+  {
+    "name": "Kamakhya",
+    "place": "Guwahati",
+    "state": "Assam",
+    "deity": "Shakti",
+    "known": "Foremost Shakti Peetha; the Ambubachi Mela each June",
+    "url": ""
+  },
+  {
+    "name": "Baidyanath Dham",
+    "place": "Deoghar",
+    "state": "Jharkhand",
+    "deity": "Shiva",
+    "known": "Jyotirlinga; destination of the Shravan kanwar yatra",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Tirumala Venkateswara",
+    "place": "Tirupati",
+    "state": "Andhra Pradesh",
+    "deity": "Vishnu",
+    "known": "Most visited temple in India; hair offering and the Tirupati laddu",
+    "url": "https://worldofhindus.com/temples/tirumala-venkateswara-tirupati/"
+  },
+  {
+    "name": "Srikalahasti",
+    "place": "Srikalahasti",
+    "state": "Andhra Pradesh",
+    "deity": "Shiva",
+    "known": "Vayu (air) linga of the Pancha Bhoota Sthalas; Rahu-Ketu puja",
+    "url": ""
+  },
+  {
+    "name": "Mallikarjuna",
+    "place": "Srisailam",
+    "state": "Andhra Pradesh",
+    "deity": "Shiva",
+    "known": "Both a Jyotirlinga and a Shakti Peetha, in the Nallamala hills",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Bhadrachalam",
+    "place": "Bhadrachalam",
+    "state": "Telangana",
+    "deity": "Rama",
+    "known": "Sita-Rama on the Godavari; Sri Rama Navami kalyanam",
+    "url": ""
+  },
+  {
+    "name": "Gnana Saraswati",
+    "place": "Basar",
+    "state": "Telangana",
+    "deity": "Saraswati",
+    "known": "Where children are brought for Aksharabhyasam, their first letters",
+    "url": ""
+  },
+  {
+    "name": "Meenakshi Amman",
+    "place": "Madurai",
+    "state": "Tamil Nadu",
+    "deity": "Parvati",
+    "known": "Twin temple of Meenakshi and Sundareswarar with towering gopurams",
+    "url": ""
+  },
+  {
+    "name": "Ramanathaswamy",
+    "place": "Rameswaram",
+    "state": "Tamil Nadu",
+    "deity": "Shiva",
+    "known": "Jyotirlinga, Char Dham, and the longest temple corridors in India",
+    "url": "https://worldofhindus.com/temples/12-jyotirlinga/"
+  },
+  {
+    "name": "Brihadeeswarar",
+    "place": "Thanjavur",
+    "state": "Tamil Nadu",
+    "deity": "Shiva",
+    "known": "Chola masterpiece completed in 1010 CE; UNESCO World Heritage Site",
+    "url": ""
+  },
+  {
+    "name": "Sri Ranganathaswamy",
+    "place": "Srirangam",
+    "state": "Tamil Nadu",
+    "deity": "Vishnu",
+    "known": "First of the 108 Divya Desams; one of the largest working temples anywhere",
+    "url": ""
+  },
+  {
+    "name": "Nataraja",
+    "place": "Chidambaram",
+    "state": "Tamil Nadu",
+    "deity": "Shiva",
+    "known": "Shiva as the cosmic dancer; the akasha (space) linga",
+    "url": ""
+  },
+  {
+    "name": "Arunachaleswarar",
+    "place": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "deity": "Shiva",
+    "known": "Agni (fire) linga; the Karthigai Deepam on the hill",
+    "url": ""
+  },
+  {
+    "name": "Guruvayur",
+    "place": "Thrissur",
+    "state": "Kerala",
+    "deity": "Krishna",
+    "known": "Guruvayurappan, the child Krishna; thousands of weddings a year",
+    "url": ""
+  },
+  {
+    "name": "Sabarimala",
+    "place": "Pathanamthitta",
+    "state": "Kerala",
+    "deity": "Ayyappa",
+    "known": "Forest shrine reached after a 41-day vrat; Makaravilakku in January",
+    "url": ""
+  },
+  {
+    "name": "Padmanabhaswamy",
+    "place": "Thiruvananthapuram",
+    "state": "Kerala",
+    "deity": "Vishnu",
+    "known": "Vishnu reclining on Ananta, seen through three doors",
+    "url": ""
+  },
+  {
+    "name": "Udupi Sri Krishna Matha",
+    "place": "Udupi",
+    "state": "Karnataka",
+    "deity": "Krishna",
+    "known": "Krishna seen through the nine-holed Kanakana Kindi window",
+    "url": ""
+  },
+  {
+    "name": "Chamundeshwari",
+    "place": "Mysuru",
+    "state": "Karnataka",
+    "deity": "Durga",
+    "known": "Hilltop goddess of Mysuru, at the heart of the Dasara festival",
+    "url": ""
+  },
+  {
+    "name": "Sharadamba",
+    "place": "Sringeri",
+    "state": "Karnataka",
+    "deity": "Saraswati",
+    "known": "Seat of the Sringeri Sharada Peetham founded by Adi Shankaracharya",
+    "url": ""
+  }
+]
