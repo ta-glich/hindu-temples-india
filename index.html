@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hindu Temples of India: Open Dataset (57 temples, 18 states)</title>
+<meta name="description" content="Free, searchable list of 57 famous Hindu temples in India by state and deity. Download as JSON or CSV. Maintained by World of Hindus.">
+<link rel="canonical" href="https://ta-glich.github.io/hindu-temples-india/">
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:24px;color:#1d2430;background:#fbfcfd}
+h1{margin:0 0 4px;color:#8a3b12}a{color:#b5531c}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+input,select{padding:8px;border:1px solid #cfd6df;border-radius:6px;font:inherit}input{flex:1;min-width:200px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px;border-bottom:1px solid #e2e6ec;vertical-align:top}
+th{background:#eef1f5}footer{margin-top:32px;font-size:14px;color:#5a6472}
+</style>
+</head>
+<body>
+<h1>Hindu Temples of India</h1>
+<p>An open dataset of 57 well-known Hindu temples across 18 states, maintained by <a href="https://worldofhindus.com/">World of Hindus</a>. Download it as <a href="data/temples.json">JSON</a> or <a href="data/temples.csv">CSV</a>, or see the <a href="https://github.com/ta-glich/hindu-temples-india">source on GitHub</a>.</p>
+<div class="bar">
+<input id="q" type="search" placeholder="Search temple, town or note…" aria-label="Search">
+<select id="st" aria-label="State"><option value="">All states</option></select>
+<select id="dt" aria-label="Deity"><option value="">All deities</option></select>
+</div>
+<p id="n"></p>
+<table><thead><tr><th>Temple</th><th>Place</th><th>Deity</th><th>Known for</th></tr></thead><tbody id="tb"></tbody></table>
+<footer>Data under CC BY 4.0. Credit: World of Hindus (worldofhindus.com). For full temple guides with timings and aarti, see <a href="https://worldofhindus.com/temples/">worldofhindus.com/temples</a>.</footer>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+fetch("data/temples.json").then(r=>r.json()).then(T=>{
+  const fill=(el,k)=>[...new Set(T.map(t=>t[k]))].sort().forEach(v=>el.add(new Option(v,v)));
+  fill(st,"state");fill(dt,"deity");
+  const draw=()=>{const s=q.value.toLowerCase();
+    const R=T.filter(t=>(!st.value||t.state===st.value)&&(!dt.value||t.deity===dt.value)&&(!s||[t.name,t.place,t.state,t.known].join(" ").toLowerCase().includes(s)));
+    n.textContent=R.length+" temples";
+    tb.innerHTML=R.map(t=>`<tr><td>${t.url?`<a href="${esc(t.url)}">${esc(t.name)}</a>`:esc(t.name)}</td><td>${esc(t.place)}, ${esc(t.state)}</td><td>${esc(t.deity)}</td><td>${esc(t.known)}</td></tr>`).join("");};
+  [q,st,dt].forEach(e=>e.addEventListener("input",draw));draw();});
+</script>
+</body>
+</html>
